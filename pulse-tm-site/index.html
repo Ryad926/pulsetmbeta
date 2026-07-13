@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Pulse TM propose un service de transport express en moto à Paris et en Île-de-France : documents confidentiels, marchandises légères, transport médical et courses urgentes."
+    >
+
+    <meta
+        name="theme-color"
+        content="#090b0d"
+    >
+
+    <title>Pulse TM | Transport express en moto</title>
+
+    <!-- Feuilles de style -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Icône du site -->
+    <link
+        rel="icon"
+        type="image/png"
+        href="assets/logos/favicon-pulse-tm.png"
+    >
+</head>
+
+<body>
+
+    <!-- ======================================================
+         EN-TÊTE / NAVIGATION
+    ======================================================= -->
+
+    <header class="site-header" id="accueil">
+        <div class="container header-container">
+
+            <a href="#accueil" class="brand" aria-label="Retour à l'accueil">
+                <img
+                    src="assets/logos/logo-pulse-tm.png"
+                    alt="Logo Pulse TM"
+                    class="brand-logo"
+                >
+
+                <div class="brand-text-fallback">
+                    <strong>PULSE <span>TM</span></strong>
+                    <small>Transport express en moto</small>
+                </div>
+            </a>
+
+            <button
+                class="mobile-menu-button"
+                type="button"
+                aria-label="Ouvrir le menu"
+                aria-expanded="false"
+                aria-controls="main-navigation"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav
+                class="main-navigation"
+                id="main-navigation"
+                aria-label="Navigation principale"
+            >
+                <a href="#accueil" class="navigation-link active">
+                    Accueil
+                </a>
+
+                <a href="#services" class="navigation-link">
+                    Nos services
+                </a>
+
+                <a href="#suivi" class="navigation-link navigation-link-new">
+                    Suivi en temps réel
+                    <span class="new-badge-small">New</span>
+                </a>
+
+                <a href="#a-propos" class="navigation-link">
+                    Qui sommes-nous
+                </a>
+
+                <a href="#contact" class="navigation-link">
+                    Contact
+                </a>
+            </nav>
+
+            <a href="#devis" class="header-quote-button">
+                <span class="button-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M6 2h9l5 5v15H6z"></path>
+                        <path d="M14 2v6h6"></path>
+                        <path d="M9 13h6"></path>
+                        <path d="M9 17h6"></path>
+                    </svg>
+                </span>
+
+                Devis rapide
+            </a>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- ======================================================
+             SECTION PRINCIPALE
+        ======================================================= -->
+
+        <section class="hero-section">
+            <div class="hero-background" aria-hidden="true"></div>
+            <div class="hero-overlay" aria-hidden="true"></div>
+
+            <div class="container hero-container">
+
+                <div class="hero-content reveal">
+
+                    <p class="hero-eyebrow">
+                        Pulse TM · Transport dédié aux professionnels
+                    </p>
+
+                    <h1>
+                        Transport express
+                        <span>professionnel</span>
+                    </h1>
+
+                    <p class="hero-location">
+                        Paris
+                        <span>•</span>
+                        Île-de-France
+                        <span>•</span>
+                        24h/24
+                        <span>•</span>
+                        7j/7
+                    </p>
+
+                    <p class="hero-description">
+                        Documents confidentiels, courses urgentes, colis
+                        sensibles et marchandises légères. Une prise en charge
+                        rapide, sécurisée et sans rupture de charge.
+                    </p>
+
+                    <div class="quote-type-buttons">
+
+                        <button
+                            class="quote-type-button quote-type-button-urgent active"
+                            type="button"
+                            data-quote-choice="urgent"
+                        >
+                            <span class="quote-button-title">
+                                Devis urgent
+                            </span>
+
+                            <span class="quote-button-delay">
+                                Prise en charge prioritaire
+                            </span>
+                        </button>
+
+                        <button
+                            class="quote-type-button"
+                            type="button"
+                            data-quote-choice="48h"
+                        >
+                            <span class="quote-button-title">
+                                Devis -48h
+                            </span>
+
+                            <span class="quote-button-delay">
+                                Jusqu’à 48 heures
+                            </span>
+                        </button>
+
+                        <button
+                            class="quote-type-button"
+                            type="button"
+                            data-quote-choice="standard"
+                        >
+                            <span class="quote-button-title">
+                                Devis standard
+                            </span>
+
+                            <span class="quote-button-delay">
+                                Au-delà de 48 heures
+                            </span>
+                        </button>
+
+                    </div>
+
+                    <div class="hero-benefits">
+
+                        <div class="hero-benefit">
+                            <span class="benefit-symbol">↯</span>
+                            <span>Intervention rapide</span>
+                        </div>
+
+                        <div class="hero-benefit">
+                            <span class="benefit-symbol">◇</span>
+                            <span>Sécurité maximale</span>
+                        </div>
+
+                        <div class="hero-benefit">
+                            <span class="benefit-symbol">◎</span>
+                            <span>Suivi en temps réel</span>
+                        </div>
+
+                        <div class="hero-benefit">
+                            <span class="benefit-symbol">◯</span>
+                            <span>Service client dédié</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="hero-visual reveal reveal-delay-1">
+                    <img
+                        src="assets/images/hero/moto-pulse-tm.png"
+                        alt="Coursier Pulse TM effectuant une livraison express à Paris"
+                        class="hero-motorcycle-image"
+                    >
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ======================================================
+             SUIVI EN TEMPS RÉEL
+        ======================================================= -->
+
+        <section class="tracking-section section-spacing" id="suivi">
+            <div class="container">
+
+                <div class="tracking-card reveal">
+
+                    <div class="tracking-new-badge">
+                        New
+                    </div>
+
+                    <div class="tracking-phone">
+                        <img
+                            src="assets/images/tracking/suivi-temps-reel.webp"
+                            alt="Interface du logiciel de suivi Pulse TM"
+                        >
+                    </div>
+
+                    <div class="tracking-content">
+
+                        <p class="section-eyebrow">
+                            Nouvelle fonctionnalité
+                        </p>
+
+                        <h2>
+                            Suivi en temps réel
+                            <span>de votre marchandise</span>
+                        </h2>
+
+                        <p>
+                            Pulse TM propose désormais un logiciel permettant
+                            de suivre votre marchandise en temps réel, depuis
+                            sa prise en charge jusqu’à sa livraison.
+                        </p>
+
+                        <p>
+                            Consultez chaque étape de la mission depuis votre
+                            téléphone ou votre ordinateur, en toute simplicité.
+                        </p>
+
+                    </div>
+
+                    <div class="tracking-features">
+
+                        <ul>
+                            <li>Suivi de la mission en direct</li>
+                            <li>Notifications à chaque étape</li>
+                            <li>Données sécurisées et confidentielles</li>
+                            <li>Disponible sur mobile et ordinateur</li>
+                        </ul>
+
+                        <a href="#devis" class="secondary-button">
+                            Demander ce service
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ======================================================
+             FORMULAIRE DE DEVIS
+        ======================================================= -->
+
+        <section class="quote-section section-spacing" id="devis">
+            <div class="container">
+
+                <div class="quote-panel reveal">
+
+                    <div class="section-heading centered-heading">
+                        <p class="section-eyebrow">
+                            Réponse personnalisée
+                        </p>
+
+                        <h2>Demander un devis</h2>
+
+                        <p>
+                            Remplissez le formulaire ci-dessous. Notre équipe
+                            vous répondra dans les meilleurs délais.
+                        </p>
+                    </div>
+
+                    <form
+                        class="quote-form"
+                        id="quote-form"
+                        method="post"
+                        novalidate
+                    >
+
+                        <!-- Choix du devis -->
+
+                        <fieldset class="form-fieldset quote-choice-fieldset">
+                            <legend>
+                                Type de devis
+                                <span>à sélectionner</span>
+                            </legend>
+
+                            <div class="quote-choice-grid">
+
+                                <label class="quote-choice active">
+                                    <input
+                                        type="radio"
+                                        name="type_devis"
+                                        value="Devis urgent"
+                                        checked
+                                        required
+                                    >
+
+                                    <span class="quote-choice-content">
+                                        <strong>Devis urgent</strong>
+                                        <small>Prise en charge prioritaire</small>
+                                    </span>
+                                </label>
+
+                                <label class="quote-choice">
+                                    <input
+                                        type="radio"
+                                        name="type_devis"
+                                        value="Devis moins de 48 heures"
+                                        required
+                                    >
+
+                                    <span class="quote-choice-content">
+                                        <strong>Devis -48h</strong>
+                                        <small>Jusqu’à 48 heures</small>
+                                    </span>
+                                </label>
+
+                                <label class="quote-choice">
+                                    <input
+                                        type="radio"
+                                        name="type_devis"
+                                        value="Devis standard"
+                                        required
+                                    >
+
+                                    <span class="quote-choice-content">
+                                        <strong>Devis standard</strong>
+                                        <small>Au-delà de 48 heures</small>
+                                    </span>
+                                </label>
+
+                            </div>
+                        </fieldset>
+
+
+                        <!-- Informations du client -->
+
+                        <div class="form-grid form-grid-four">
+
+                            <div class="form-group">
+                                <label for="nom">
+                                    Nom complet
+                                    <span class="required">*</span>
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="nom"
+                                    name="nom"
+                                    placeholder="Votre nom"
+                                    autocomplete="name"
+                                    required
+                                >
+
+                                <small class="field-error"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="entreprise">
+                                    Entreprise
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="entreprise"
+                                    name="entreprise"
+                                    placeholder="Nom de votre entreprise"
+                                    autocomplete="organization"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="telephone">
+                                    Téléphone
+                                    <span class="required">*</span>
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="telephone"
+                                    name="telephone"
+                                    placeholder="06 00 00 00 00"
+                                    autocomplete="tel"
+                                    required
+                                >
+
+                                <small class="field-error"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">
+                                    Adresse e-mail
+                                    <span class="required">*</span>
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="votre@email.com"
+                                    autocomplete="email"
+                                    required
+                                >
+
+                                <small class="field-error"></small>
+                            </div>
+
+                        </div>
+
+
+                        <!-- Adresses -->
+
+                        <div class="form-grid form-grid-two">
+
+                            <div class="form-group">
+                                <label for="adresse-depart">
+                                    Adresse de départ
+                                    <span class="required">*</span>
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="adresse-depart"
+                                    name="adresse_depart"
+                                    placeholder="Adresse complète de départ"
+                                    autocomplete="street-address"
+                                    required
+                                >
+
+                                <small class="field-error"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="adresse-arrivee">
+                                    Adresse d’arrivée
+                                    <span class="required">*</span>
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="adresse-arrivee"
+                                    name="adresse_arrivee"
+                                    placeholder="Adresse complète d’arrivée"
+                                    required
+                                >
+
+                                <small class="field-error"></small>
+                            </div>
+
+                        </div>
+
+
+                        <!-- Marchandise -->
+
+                        <div class="form-grid form-grid-three">
+
+                            <div class="form-group">
+                                <label for="marchandise">
+                                    Nature de la marchandise
+                                    <span class="required">*</span>
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="marchandise"
+                                    name="marchandise"
+                                    placeholder="Documents, colis, matériel, prélèvements…"
+                                    required
+                                >
+
+                                <small class="field-error"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="poids">
+                                    Poids en kilogrammes
+                                    <span class="required">*</span>
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="poids"
+                                    name="poids"
+                                    placeholder="Exemple : 2,5"
+                                    min="0"
+                                    step="0.1"
+                                    required
+                                >
+
+                                <p class="field-information">
+                                    Indiquez <strong>0</strong> pour des
+                                    documents papier ou un classeur.
+                                </p>
+
+                                <small class="field-error"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="dimensions">
+                                    Taille ou dimensions
+                                    <span class="required">*</span>
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="dimensions"
+                                    name="dimensions"
+                                    placeholder="Exemple : 30 × 20 × 10 cm"
+                                    required
+                                >
+
+                                <p class="field-information">
+                                    Indiquez <strong>0</strong> pour des
+                                    documents papier ou un classeur.
+                                </p>
+
+                                <small class="field-error"></small>
+                            </div>
+
+                        </div>
+
+
+                        <!-- Date, suivi et commentaire -->
+
+                        <div class="form-grid form-grid-three">
+
+                            <div class="form-group">
+                                <label for="date-transport">
+                                    Date et heure souhaitées
+                                    <span class="required">*</span>
+                                </label>
+
+                                <input
+                                    type="datetime-local"
+                                    id="date-transport"
+                                    name="date_transport"
+                                    required
+                                >
+
+                                <small class="field-error"></small>
+                            </div>
+
+                            <fieldset class="form-fieldset tracking-choice-fieldset">
+                                <legend>
+                                    Suivi en temps réel de la marchandise
+                                    <span class="required">*</span>
+                                </legend>
+
+                                <div class="radio-options">
+
+                                    <label class="radio-option">
+                                        <input
+                                            type="radio"
+                                            name="suivi_temps_reel"
+                                            value="Oui"
+                                            checked
+                                            required
+                                        >
+
+                                        <span class="custom-radio"></span>
+                                        Oui
+                                    </label>
+
+                                    <label class="radio-option">
+                                        <input
+                                            type="radio"
+                                            name="suivi_temps_reel"
+                                            value="Non"
+                                            required
+                                        >
+
+                                        <span class="custom-radio"></span>
+                                        Non
+                                    </label>
+
+                                </div>
+                            </fieldset>
+
+                            <div class="form-group">
+                                <label for="commentaire">
+                                    Commentaire
+                                    <span class="optional">(facultatif)</span>
+                                </label>
+
+                                <textarea
+                                    id="commentaire"
+                                    name="commentaire"
+                                    rows="4"
+                                    placeholder="Informations complémentaires…"
+                                ></textarea>
+                            </div>
+
+                        </div>
+
+
+                        <!-- Consentement -->
+
+                        <div class="form-consent">
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    id="consentement"
+                                    name="consentement"
+                                    required
+                                >
+
+                                <span>
+                                    J’accepte que mes informations soient
+                                    utilisées pour traiter ma demande de devis.
+                                </span>
+                            </label>
+
+                            <small class="field-error"></small>
+                        </div>
+
+
+                        <!-- Envoi -->
+
+                        <div class="form-submit-area">
+
+                            <button
+                                type="submit"
+                                class="primary-button form-submit-button"
+                            >
+                                Envoyer ma demande de devis
+
+                                <span aria-hidden="true">↗</span>
+                            </button>
+
+                            <p class="form-security-message">
+                                Vos données sont sécurisées et confidentielles.
+                            </p>
+
+                            <div
+                                class="form-status-message"
+                                id="form-status-message"
+                                aria-live="polite"
+                            ></div>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ======================================================
+             NOS SERVICES
+        ======================================================= -->
+
+        <section class="services-section section-spacing" id="services">
+            <div class="container">
+
+                <div class="section-heading centered-heading reveal">
+                    <p class="section-eyebrow">
+                        Des solutions dédiées
+                    </p>
+
+                    <h2>Nos services</h2>
+
+                    <p>
+                        Une réponse rapide et professionnelle pour les besoins
+                        ponctuels ou réguliers des entreprises.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+
+                    <article class="service-card reveal">
+                        <span class="service-number">01</span>
+
+                        <div class="service-icon">▱</div>
+
+                        <h3>Documents urgents</h3>
+
+                        <p>
+                            Transport rapide et sécurisé de documents
+                            confidentiels, contrats, dossiers et plis urgents.
+                        </p>
+                    </article>
+
+                    <article class="service-card reveal reveal-delay-1">
+                        <span class="service-number">02</span>
+
+                        <div class="service-icon">◉</div>
+
+                        <h3>Transport médical</h3>
+
+                        <p>
+                            Acheminement de prélèvements, échantillons,
+                            poches de sang et matériel médical.
+                        </p>
+                    </article>
+
+                    <article class="service-card reveal reveal-delay-2">
+                        <span class="service-number">03</span>
+
+                        <div class="service-icon">▰</div>
+
+                        <h3>Matériel informatique</h3>
+
+                        <p>
+                            Transport sécurisé de matériel informatique,
+                            électronique et équipements sensibles.
+                        </p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <span class="service-number">04</span>
+
+                        <div class="service-icon">□</div>
+
+                        <h3>Appels d’offres</h3>
+
+                        <p>
+                            Dépôt et retrait d’appels d’offres et de documents
+                            administratifs sensibles dans les délais prévus.
+                        </p>
+                    </article>
+
+                    <article class="service-card reveal reveal-delay-1">
+                        <span class="service-number">05</span>
+
+                        <div class="service-icon">▣</div>
+
+                        <h3>Courses entreprises</h3>
+
+                        <p>
+                            Courses dédiées et livraisons sur mesure pour les
+                            entreprises, cabinets et professionnels.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ======================================================
+             QUI SOMMES-NOUS
+        ======================================================= -->
+
+        <section class="about-section section-spacing" id="a-propos">
+            <div class="container">
+
+                <div class="about-grid">
+
+                    <div class="about-content reveal">
+
+                        <p class="section-eyebrow">
+                            Votre partenaire transport
+                        </p>
+
+                        <h2>
+                            Pourquoi choisir
+                            <span>Pulse TM ?</span>
+                        </h2>
+
+                        <p>
+                            Pulse TM accompagne les entreprises dans leurs
+                            transports urgents et leurs courses professionnelles
+                            à Paris et dans toute l’Île-de-France.
+                        </p>
+
+                        <p>
+                            Chaque mission est organisée sans rupture de charge :
+                            votre marchandise est prise en charge par un coursier
+                            dédié jusqu’à sa remise au destinataire.
+                        </p>
+
+                        <ul class="commitment-list">
+                            <li>Disponibilité 24h/24 et 7j/7</li>
+                            <li>Coursiers professionnels et expérimentés</li>
+                            <li>Transport dédié sans rupture de charge</li>
+                            <li>Confidentialité et sécurité renforcées</li>
+                            <li>Couverture complète de l’Île-de-France</li>
+                            <li>Un interlocuteur unique pour votre mission</li>
+                        </ul>
+
+                    </div>
+
+                    <div class="statistics-grid reveal reveal-delay-1">
+
+                        <div class="statistic-card">
+                            <strong>24/7</strong>
+                            <span>Disponibilité</span>
+                        </div>
+
+                        <div class="statistic-card">
+                            <strong>100 %</strong>
+                            <span>Transport dédié</span>
+                        </div>
+
+                        <div class="statistic-card">
+                            <strong>1</strong>
+                            <span>Interlocuteur unique</span>
+                        </div>
+
+                        <div class="statistic-card">
+                            <strong>IDF</strong>
+                            <span>Zone d’intervention</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ======================================================
+             CONTACT
+        ======================================================= -->
+
+        <section class="contact-section section-spacing" id="contact">
+            <div class="container">
+
+                <div class="contact-panel reveal">
+
+                    <div class="contact-content">
+
+                        <p class="section-eyebrow">
+                            Une course à organiser ?
+                        </p>
+
+                        <h2>Contactez Pulse TM</h2>
+
+                        <p>
+                            Notre équipe est disponible pour étudier votre
+                            demande urgente ou planifier une course professionnelle.
+                        </p>
+
+                        <div class="contact-details">
+
+                            <a href="tel:+33600000000">
+                                <span>Téléphone</span>
+                                <strong>06 00 00 00 00</strong>
+                            </a>
+
+                            <a href="mailto:contact@pulsetm.fr">
+                                <span>Adresse e-mail</span>
+                                <strong>contact@pulsetm.fr</strong>
+                            </a>
+
+                            <div class="contact-detail">
+                                <span>Zone d’intervention</span>
+                                <strong>Paris et Île-de-France</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="contact-qr-code">
+
+                        <img
+                            src="assets/images/qr-code-pulse-tm.png"
+                            alt="QR code du formulaire de devis Pulse TM"
+                        >
+
+                        <strong>Scannez-moi</strong>
+
+                        <p>
+                            Pour accéder rapidement à notre formulaire de devis.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ======================================================
+         PIED DE PAGE
+    ======================================================= -->
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+
+            <a href="#accueil" class="footer-brand">
+                <img
+                    src="assets/logos/logo-pulse-tm.png"
+                    alt="Pulse TM"
+                >
+            </a>
+
+            <div class="footer-links">
+                <a href="pages/mentions-legales.html">
+                    Mentions légales
+                </a>
+
+                <a href="pages/politique-confidentialite.html">
+                    Politique de confidentialité
+                </a>
+            </div>
+
+            <p class="footer-copyright">
+                © <span id="current-year"></span> Pulse TM.
+                Tous droits réservés.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- Bouton fixe pour mobile -->
+
+    <a href="#devis" class="mobile-fixed-quote-button">
+        Demander un devis
+    </a>
+
+
+    <!-- Scripts JavaScript -->
+
+    <script src="js/navigation.js"></script>
+    <script src="js/devis.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>

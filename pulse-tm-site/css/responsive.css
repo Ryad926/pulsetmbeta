@@ -1,0 +1,748 @@
+/* =========================================================
+   PULSE TM — RESPONSIVE
+   Adaptation ordinateur, tablette et téléphone
+========================================================= */
+
+
+/* =========================================================
+   1. ÉCRANS INTERMÉDIAIRES
+========================================================= */
+
+@media (max-width: 1180px) {
+
+    .main-navigation {
+        gap: 18px;
+    }
+
+    .navigation-link {
+        font-size: 0.7rem;
+    }
+
+    .hero-container {
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(360px, 0.9fr);
+    }
+
+    .hero-content h1 {
+        font-size: clamp(2.8rem, 6vw, 4.8rem);
+    }
+
+    .tracking-card {
+        grid-template-columns:
+            210px
+            minmax(0, 1fr)
+            250px;
+
+        gap: 26px;
+        padding: 34px 30px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .service-card:nth-child(4),
+    .service-card:nth-child(5) {
+        min-height: 230px;
+    }
+
+    .form-grid-four {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* =========================================================
+   2. TABLETTES ET PETITS ORDINATEURS
+========================================================= */
+
+@media (max-width: 980px) {
+
+    .container {
+        width: min(
+            calc(100% - 36px),
+            var(--container-width)
+        );
+    }
+
+    .section-spacing {
+        padding: 48px 0;
+    }
+
+
+    /* HEADER */
+
+    .header-container {
+        min-height: 74px;
+    }
+
+    .brand-logo {
+        width: 132px;
+    }
+
+    .brand-text-fallback small {
+        display: none;
+    }
+
+    .header-quote-button {
+        display: none;
+    }
+
+    .mobile-menu-button {
+        display: block;
+        position: relative;
+        z-index: 1100;
+    }
+
+    .main-navigation {
+        position: fixed;
+        z-index: 1050;
+        top: 0;
+        right: 0;
+
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 0;
+
+        width: min(82vw, 380px);
+        height: 100vh;
+        padding:
+            110px
+            28px
+            40px;
+
+        background:
+            linear-gradient(
+                160deg,
+                rgba(17, 20, 24, 0.99),
+                rgba(7, 8, 10, 0.99)
+            );
+
+        border-left: 1px solid var(--color-border);
+
+        box-shadow:
+            -20px 0 60px rgba(0, 0, 0, 0.5);
+
+        transform: translateX(105%);
+
+        transition:
+            transform 0.35s ease;
+    }
+
+    .main-navigation.is-open {
+        transform: translateX(0);
+    }
+
+    .navigation-link {
+        width: 100%;
+        padding: 18px 0;
+
+        border-bottom: 1px solid var(--color-border);
+
+        color: var(--color-text);
+        font-size: 0.88rem;
+    }
+
+    .navigation-link::after {
+        bottom: 10px;
+    }
+
+    .mobile-menu-button.is-active span:nth-child(1) {
+        transform:
+            translateY(7px)
+            rotate(45deg);
+    }
+
+    .mobile-menu-button.is-active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .mobile-menu-button.is-active span:nth-child(3) {
+        transform:
+            translateY(-7px)
+            rotate(-45deg);
+    }
+
+
+    /* HERO */
+
+    .hero-section {
+        min-height: auto;
+        padding:
+            120px
+            0
+            50px;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .hero-content {
+        max-width: 720px;
+        padding:
+            30px
+            0
+            10px;
+    }
+
+    .hero-content h1 {
+        max-width: 720px;
+
+        font-size: clamp(3rem, 9vw, 5.3rem);
+    }
+
+    .hero-description {
+        max-width: 650px;
+    }
+
+    .hero-visual {
+        min-height: 430px;
+    }
+
+    .hero-motorcycle-image {
+        max-height: 470px;
+    }
+
+    .hero-overlay {
+        background:
+            linear-gradient(
+                to bottom,
+                rgba(8, 10, 12, 0.98) 0%,
+                rgba(8, 10, 12, 0.78) 45%,
+                rgba(8, 10, 12, 0.84) 72%,
+                rgba(8, 10, 12, 0.98) 100%
+            );
+    }
+
+
+    /* SUIVI */
+
+    .tracking-card {
+        grid-template-columns:
+            200px
+            minmax(0, 1fr);
+
+        gap: 26px;
+    }
+
+    .tracking-features {
+        grid-column: 1 / -1;
+
+        padding:
+            24px
+            0
+            0;
+
+        border-top: 1px solid var(--color-border);
+        border-left: 0;
+    }
+
+    .tracking-features ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* FORMULAIRE */
+
+    .quote-panel {
+        padding: 30px;
+    }
+
+    .form-grid-three {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .form-grid-three > :last-child {
+        grid-column: 1 / -1;
+    }
+
+
+    /* SERVICES */
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-card {
+        min-height: 230px;
+    }
+
+
+    /* À PROPOS */
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .statistics-grid {
+        min-height: 360px;
+    }
+
+
+    /* CONTACT */
+
+    .contact-panel {
+        grid-template-columns: 1fr 190px;
+        gap: 30px;
+        padding: 34px;
+    }
+
+    .contact-details {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* FOOTER */
+
+    .footer-container {
+        flex-wrap: wrap;
+    }
+
+    .footer-brand {
+        width: 100%;
+    }
+}
+
+
+/* =========================================================
+   3. GRANDES TABLETTES VERTICALES ET MOBILES
+========================================================= */
+
+@media (max-width: 760px) {
+
+    .container {
+        width: min(
+            calc(100% - 28px),
+            var(--container-width)
+        );
+    }
+
+    .section-spacing {
+        padding: 40px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 28px;
+    }
+
+    .section-heading h2,
+    .tracking-content h2,
+    .about-content h2,
+    .contact-content h2 {
+        font-size: clamp(1.9rem, 8vw, 2.7rem);
+    }
+
+
+    /* HERO */
+
+    .hero-section {
+        padding-top: 100px;
+    }
+
+    .hero-content {
+        padding-top: 20px;
+    }
+
+    .hero-content h1 {
+        margin-bottom: 18px;
+
+        font-size: clamp(2.6rem, 13vw, 4.3rem);
+        line-height: 0.98;
+    }
+
+    .hero-eyebrow {
+        font-size: 0.64rem;
+    }
+
+    .hero-location {
+        gap: 7px;
+        font-size: 0.76rem;
+    }
+
+    .hero-description {
+        font-size: 0.92rem;
+    }
+
+    .quote-type-buttons {
+        grid-template-columns: 1fr;
+    }
+
+    .quote-type-button {
+        min-height: 70px;
+    }
+
+    .hero-benefits {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .hero-benefit {
+        align-items: flex-start;
+    }
+
+    .hero-visual {
+        min-height: 330px;
+        margin-top: -10px;
+    }
+
+    .hero-motorcycle-image {
+        max-height: 360px;
+    }
+
+
+    /* SUIVI */
+
+    .tracking-card {
+        grid-template-columns: 1fr;
+        gap: 24px;
+
+        padding:
+            30px
+            24px
+            26px;
+    }
+
+    .tracking-phone {
+        width: 100%;
+        height: 240px;
+        margin-top: 12px;
+    }
+
+    .tracking-phone img {
+        margin-inline: auto;
+    }
+
+    .tracking-features {
+        grid-column: auto;
+    }
+
+    .tracking-features ul {
+        grid-template-columns: 1fr;
+    }
+
+    .tracking-features .secondary-button {
+        width: 100%;
+    }
+
+
+    /* FORMULAIRE */
+
+    .quote-panel {
+        padding: 24px 18px;
+    }
+
+    .quote-choice-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quote-choice-content {
+        align-items: flex-start;
+        min-height: 66px;
+        padding: 14px 16px;
+
+        text-align: left;
+    }
+
+    .form-grid-two,
+    .form-grid-three,
+    .form-grid-four {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid-three > :last-child {
+        grid-column: auto;
+    }
+
+    .form-group input {
+        height: 50px;
+    }
+
+    .tracking-choice-fieldset {
+        padding:
+            14px
+            0;
+    }
+
+    .radio-options {
+        min-height: auto;
+    }
+
+    .form-submit-button {
+        width: 100%;
+        min-width: 0;
+    }
+
+
+    /* SERVICES */
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card,
+    .service-card:nth-child(4),
+    .service-card:nth-child(5) {
+        min-height: auto;
+    }
+
+
+    /* À PROPOS */
+
+    .about-content {
+        padding: 28px 22px;
+    }
+
+    .statistics-grid {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .statistic-card {
+        min-height: 145px;
+    }
+
+
+    /* CONTACT */
+
+    .contact-panel {
+        grid-template-columns: 1fr;
+        gap: 34px;
+
+        padding: 28px 22px;
+    }
+
+    .contact-qr-code {
+        padding-top: 24px;
+
+        border-top: 1px solid var(--color-border);
+    }
+
+    .contact-qr-code img {
+        width: 170px;
+        height: 170px;
+    }
+
+
+    /* FOOTER */
+
+    .site-footer {
+        padding-bottom: 92px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .mobile-fixed-quote-button {
+        display: flex;
+    }
+}
+
+
+/* =========================================================
+   4. PETITS MOBILES
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .container {
+        width: min(
+            calc(100% - 22px),
+            var(--container-width)
+        );
+    }
+
+    .header-container {
+        min-height: 68px;
+    }
+
+    .brand-logo {
+        width: 118px;
+    }
+
+    .brand-text-fallback strong {
+        font-size: 0.96rem;
+    }
+
+    .mobile-menu-button {
+        width: 42px;
+        height: 42px;
+    }
+
+
+    /* HERO */
+
+    .hero-section {
+        padding-top: 88px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(2.35rem, 14vw, 3.6rem);
+    }
+
+    .hero-location {
+        font-size: 0.68rem;
+    }
+
+    .hero-description {
+        font-size: 0.88rem;
+    }
+
+    .hero-benefits {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-visual {
+        min-height: 270px;
+    }
+
+    .hero-motorcycle-image {
+        max-height: 290px;
+    }
+
+
+    /* CARTES ET PANNEAUX */
+
+    .tracking-card,
+    .quote-panel,
+    .about-content,
+    .contact-panel {
+        border-radius: 18px;
+    }
+
+    .tracking-new-badge {
+        top: 16px;
+        left: 16px;
+    }
+
+    .tracking-phone {
+        height: 210px;
+    }
+
+
+    /* FORMULAIRE */
+
+    .quote-panel {
+        padding:
+            22px
+            14px;
+    }
+
+    .quote-choice-fieldset {
+        padding: 12px;
+    }
+
+    .form-grid {
+        gap: 14px;
+    }
+
+    .form-group label,
+    .form-fieldset legend {
+        font-size: 0.76rem;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        font-size: 0.9rem;
+    }
+
+    .radio-options {
+        gap: 18px;
+    }
+
+
+    /* STATISTIQUES */
+
+    .statistic-card strong {
+        font-size: 2.3rem;
+    }
+
+
+    /* CONTACT */
+
+    .contact-details strong {
+        overflow-wrap: anywhere;
+    }
+
+
+    /* BOUTON FIXE */
+
+    .mobile-fixed-quote-button {
+        right: 11px;
+        bottom: 11px;
+        left: 11px;
+    }
+}
+
+
+/* =========================================================
+   5. TÉLÉPHONES TRÈS ÉTROITS
+========================================================= */
+
+@media (max-width: 360px) {
+
+    .hero-content h1 {
+        font-size: 2.25rem;
+    }
+
+    .quote-type-button {
+        padding:
+            13px
+            14px;
+    }
+
+    .quote-button-title {
+        font-size: 0.8rem;
+    }
+
+    .quote-button-delay {
+        font-size: 0.66rem;
+    }
+
+    .contact-qr-code img {
+        width: 145px;
+        height: 145px;
+    }
+}
+
+
+/* =========================================================
+   6. PAYSAGE SUR PETIT ÉCRAN
+========================================================= */
+
+@media (
+    max-height: 520px
+)
+and (
+    orientation: landscape
+)
+and (
+    max-width: 980px
+) {
+
+    .main-navigation {
+        padding-top: 76px;
+        overflow-y: auto;
+    }
+
+    .navigation-link {
+        padding: 12px 0;
+    }
+
+    .hero-section {
+        padding-top: 90px;
+    }
+}
